@@ -20,7 +20,9 @@ const User = sequelize.define(
             allowNull: false,
             unique: true,
             validate: {
-                isEmail: true,
+                isEmail: {
+                    msg: "Email must be a valid email address",
+                },
             },
         },
         phone: {
@@ -30,6 +32,7 @@ const User = sequelize.define(
             validate: {
                 is: {
                     args: /^[0-9]{10}$/,
+                    msg: "Phone number must be exactly 10 digits",
                 },
             },
         }
