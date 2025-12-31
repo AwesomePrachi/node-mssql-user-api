@@ -1,7 +1,6 @@
 import express from "express";
 import dotenv from "dotenv";
 import { connectDB } from "./config/db.config.js";
-import User from "./models/user.model.js";
 import userRouter from "./routes/user.route.js";
 
 dotenv.config()
